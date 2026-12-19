@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#c8e8fa"><title>آموزشگاه مجازی علمی برتر پاسارگاد</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{--sky:#c8e8fa;--pale:#eaf8fc;--ink:#263c4b;--muted:#8296a3;--blue:#bceaf3;--orange:#ffdda4;--green:#91e8b5;--shadow:0 12px 32px #527e9620}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#f9fcfd,#e8f6fb);font-family:Vazirmatn,Tahoma,sans-serif;color:var(--ink);min-height:100vh}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}.hidden{display:none!important}
+.login-wrap{min-height:100vh;display:grid;place-items:center;padding:20px}.login-card{width:min(440px,100%);background:#ffffffed;border:1px solid #e6f1f5;border-radius:28px;padding:28px;box-shadow:0 22px 65px #5a849a24;text-align:center}.login-card img{width:82px;height:82px;object-fit:contain;padding:6px;border-radius:22px;background:#f4fbfd}.login-card h1{font-size:20px;margin:12px 0 5px}.login-card p{color:var(--muted);font-size:12px;margin:0 0 20px}.tabs{display:flex;gap:8px;background:#edf7fa;padding:5px;border-radius:15px;margin-bottom:18px}.tabs button{flex:1;background:transparent;border-radius:11px;padding:10px;font-size:12px;color:#557184}.tabs button.active{background:white;box-shadow:0 3px 12px #6d91a21a;color:#1e617f}.field{text-align:right;margin:12px 0}.field label{display:block;font-size:11px;margin-bottom:6px;color:#5e7787}.field input,.field select,.field textarea{width:100%;border:1px solid #dcebf1;border-radius:12px;padding:11px 12px;background:#fbfeff;outline:none;font-size:12px;color:var(--ink)}.field input:focus,.field textarea:focus,.field select:focus{border-color:#86c9e2}.primary{background:#6bbbd8;color:#fff;border-radius:13px;padding:11px 18px;font-size:12px;font-weight:700}.primary:hover{filter:brightness(.96)}.secondary{background:#e3f5fa;color:#37677c;border-radius:12px;padding:10px 14px;font-size:12px}.danger{background:#ffe6e2;color:#a64d43;border-radius:10px;padding:7px 10px;font-size:10px}.hint{font-size:10px;color:#8296a3;line-height:2;margin-top:13px}.error{background:#fff0ed;color:#a3483e;border-radius:10px;padding:8px;font-size:11px;margin:10px 0}
+.app{max-width:1500px;margin:auto;min-height:100vh;padding:16px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:18px}.sidebar{background:linear-gradient(180deg,#c8e9fb,#b9e2f8);border-radius:26px;padding:20px 15px;box-shadow:var(--shadow);display:flex;flex-direction:column;min-height:calc(100vh - 32px);position:sticky;top:16px;height:calc(100vh - 32px)}.brand{display:flex;align-items:center;gap:9px;padding:0 3px 18px;border-bottom:1px solid #ffffff90}.brand img{width:43px;height:43px;object-fit:contain;border-radius:13px;background:#fff;padding:3px}.brand strong{font-size:15px}.brand small{display:block;font-size:9px;color:#5f7d90}.nav{display:grid;gap:6px;margin-top:18px}.nav button{background:transparent;color:#4b687a;text-align:right;padding:11px;border-radius:13px;display:flex;align-items:center;gap:11px;font-size:12px}.nav button:hover,.nav button.active{background:#ffffffb5;color:#225a78}.ico{width:21px;text-align:center;font-size:17px}.nav .logout{margin-top:auto;background:#ffffff80}
+main{min-width:0;padding:3px 0}.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:2px 0 17px}.search{background:#fff;border:1px solid #e0edf2;border-radius:30px;padding:10px 15px;width:min(340px,65%);box-shadow:0 5px 20px #8daab51a}.search input{border:0;outline:0;width:90%;font-size:12px}.profile{display:flex;align-items:center;gap:8px;background:#fff;border-radius:30px;padding:6px 12px;font-size:11px;box-shadow:var(--shadow)}.avatar{width:30px;height:30px;border-radius:50%;background:#d9f2f8;display:grid;place-items:center}.hero{min-height:135px;border-radius:23px;background:linear-gradient(110deg,#ffdfaa,#ffcf8d);display:flex;align-items:center;justify-content:space-between;padding:20px 25px;box-shadow:var(--shadow);margin-bottom:18px}.hero h2{font-size:19px;margin:0 0 7px;line-height:1.8}.hero p{font-size:11px;margin:0;color:#775b38}.hero .art{font-size:60px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}.stat{background:#fff;border-radius:18px;padding:15px;box-shadow:var(--shadow)}.stat span{font-size:11px;color:var(--muted)}.stat b{display:block;font-size:23px;margin-top:7px}.panel{background:#fff;border:1px solid #e7f0f4;border-radius:20px;padding:17px;box-shadow:var(--shadow);margin-bottom:15px}.panel h3{font-size:14px;margin:0 0 13px}.page-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:3px 0 15px}.page-title h2{font-size:18px;margin:0}.actions{display:flex;gap:7px;flex-wrap:wrap}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:520px;font-size:11px}th,td{padding:11px 9px;border-bottom:1px solid #edf2f4;text-align:right}th{color:#6c8796;background:#f7fbfc;font-weight:700}td{color:#3f5867}.empty{padding:22px;text-align:center;color:#8ca0aa;font-size:12px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}.form-grid .full{grid-column:1/-1}.notice{font-size:11px;color:#6d8593;background:#f0f9fc;padding:11px;border-radius:12px;line-height:2}.tag{display:inline-block;background:#e2f6fa;padding:5px 9px;border-radius:20px;font-size:10px}
+@media(max-width:760px){.app{display:flex;flex-direction:column;padding:10px;gap:10px}.sidebar{position:fixed;z-index:20;inset:auto 9px 9px;height:auto;min-height:0;padding:7px;border-radius:20px}.brand{display:none}.nav{display:flex;justify-content:space-around;gap:2px;margin:0}.nav button{flex-direction:column;gap:2px;padding:7px 3px;font-size:9px;flex:1;text-align:center}.nav button .ico{font-size:16px}.nav .logout{margin:0}.main-wrap{padding-bottom:75px}main{padding:0}.topbar{margin:0 0 12px}.search{width:60%;padding:9px 12px}.profile{font-size:10px}.hero{min-height:115px;padding:15px;border-radius:19px}.hero h2{font-size:15px}.hero .art{font-size:43px}.stats{gap:7px}.stat{padding:11px;border-radius:15px}.stat span{font-size:9px}.stat b{font-size:19px}.panel{padding:13px;border-radius:17px}.page-title h2{font-size:15px}.form-grid{grid-template-columns:1fr}.form-grid .full{grid-column:auto}.login-card{padding:22px}}
+.search-muted{opacity:.28;transition:opacity .15s}
+.academic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.subject-card{background:#fbfeff;border:1px solid #e6f1f5;border-radius:15px;padding:13px}.subject-top{display:flex;justify-content:space-between;gap:8px;font-size:12px;margin-bottom:9px}.progress{height:9px;border-radius:20px;background:#eaf2f5;overflow:hidden}.progress>i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#73c4dc,#7bd9b0)}.status-pill{display:inline-block;border-radius:30px;padding:5px 10px;font-size:10px;background:#e4f8ed;color:#23744b}.status-warn{background:#fff3df;color:#95621c}.metric-note{font-size:10px;color:var(--muted);margin-top:7px}.student-shortcuts{display:flex;gap:8px;flex-wrap:wrap}.student-shortcuts button{flex:1;min-width:125px}.grade-score{font-weight:800;color:#286d88}.academic-empty{padding:18px;background:#f5fafc;border-radius:14px;color:#78909c;font-size:12px;text-align:center}
+@media(max-width:760px){.academic-grid{grid-template-columns:1fr}}\n</style></head>
+<body>
+<section id="loginScreen" class="login-wrap">
+ <div class="login-card">
+  <img src="assets/pasargad-logo.webp" alt="لوگوی آموزشگاه">
+  <h1>آموزشگاه مجازی علمی برتر پاسارگاد</h1><p>به پنل آموزشی خود خوش آمدید</p>
+  <div class="tabs"><button id="studentTab" class="active" type="button">ورود دانش‌آموز</button><button id="adminTab" type="button">ورود مدیر</button></div>
+  <form id="studentLogin"><div class="field"><label>کد دانش‌آموزی</label><input id="studentCode" required placeholder="مثلاً 1001"></div><button class="primary" style="width:100%">ورود به پنل دانش‌آموز</button></form>
+  <form id="adminLogin" class="hidden"><div class="field"><label>نام کاربری مدیر</label><input id="adminUser" required autocomplete="username" placeholder="admin" value="admin"></div><div class="field"><label>رمز عبور مدیر</label><input id="adminPassword" type="password" required autocomplete="current-password" placeholder="رمز عبور مدیر"></div><button class="primary" style="width:100%" type="submit">ورود به پنل مدیریت</button></form>
+  <div id="loginError" class="error hidden"></div>
+  <div class="hint">برای ورود دانش‌آموز، ابتدا مدیر باید کد دانش‌آموزی را در سامانه ثبت کند.</div>
+ </div>
+</section>
+<div id="app" class="app hidden">
+ <aside class="sidebar"><div class="brand"><img src="assets/pasargad-logo.webp"><div><strong>پاسارگاد</strong><small>سامانه آموزشی</small></div></div><nav class="nav" id="nav"></nav></aside>
+ <div class="main-wrap"><main><header class="topbar"><div class="search">⌕ <input id="globalSearch" placeholder="جستجو در این بخش..."></div><div class="profile"><span class="avatar">👤</span><span id="userLabel"></span></div></header><section id="view"></section></main></div>
+</div>
+<script>
+const KEY='pasargad_school_v2';
+const initial={students:[],exams:[],grades:[],assignments:[],announcements:[]};
+let db=loadDB(),role='',currentStudent=null,activePage='dashboard';
+let memoryStore = null;
+function loadDB(){
+  try {
+    const raw = window.localStorage.getItem(KEY);
+    const parsed=raw ? JSON.parse(raw) : {};
+    return {students:Array.isArray(parsed.students)?parsed.students:[],exams:Array.isArray(parsed.exams)?parsed.exams:[],grades:Array.isArray(parsed.grades)?parsed.grades:[],assignments:Array.isArray(parsed.assignments)?parsed.assignments:[],announcements:Array.isArray(parsed.announcements)?parsed.announcements:[]};
+  } catch(e) {
+    memoryStore = memoryStore || JSON.parse(JSON.stringify(initial));
+    return {...initial, ...memoryStore};
+  }
+}
+let remoteSaveChain = Promise.resolve();
+function saveDB(){
+  const snapshot = JSON.stringify(db);
+  try { window.localStorage.setItem(KEY, snapshot); } catch(e) { memoryStore = JSON.parse(snapshot); }
+  if(role === 'admin'){
+    const token = localStorage.getItem('pasargad_admin_token');
+    if(token){
+      remoteSaveChain = remoteSaveChain.then(()=>fetch('/api/sync',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+token},body:snapshot}))
+        .then(async r=>{if(!r.ok){const x=await r.json().catch(()=>({}));throw new Error(x.error||'ذخیره آنلاین انجام نشد');}})
+        .catch(err=>{console.error(err);showSyncError(err.message);});
+    }
+  }
+}
+function showSyncError(message){
+ const old=document.getElementById('syncError'); if(old) old.remove();
+ const n=document.createElement('div'); n.id='syncError'; n.className='error'; n.textContent='خطا در همگام‌سازی آنلاین: '+message;
+ document.querySelector('#view')?.prepend(n);
+}
+async function loadRemoteForAdmin(token){
+ const r=await fetch('/api/sync',{headers:{'Authorization':'Bearer '+token}});
+ const x=await r.json().catch(()=>({})); if(!r.ok) throw new Error(x.error||'دریافت اطلاعات ناموفق بود');
+ if(x.empty){
+   const local=loadDB(); const has=Object.values(local).some(v=>Array.isArray(v)&&v.length);
+   db=local; if(has) await fetch('/api/sync',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+token},body:JSON.stringify(db)}).then(async z=>{if(!z.ok)throw new Error((await z.json()).error||'انتقال اطلاعات قبلی ناموفق بود')});
+ } else { db=normalizeDB(x.db); try{localStorage.setItem(KEY,JSON.stringify(db));}catch(e){} }
+}
+function normalizeDB(v){v=v&&typeof v==='object'?v:{};return {students:Array.isArray(v.students)?v.students:[],exams:Array.isArray(v.exams)?v.exams:[],grades:Array.isArray(v.grades)?v.grades:[],assignments:Array.isArray(v.assignments)?v.assignments:[],announcements:Array.isArray(v.announcements)?v.announcements:[]};}
+async function loadRemoteStudent(code){
+ const r=await fetch('/api/sync?code='+encodeURIComponent(code)); const x=await r.json().catch(()=>({}));
+ if(!r.ok) throw new Error(x.error||'کد دانش‌آموزی در سامانه ثبت نشده است.');
+ db=normalizeDB(x.db); currentStudent=x.student; try{localStorage.setItem(KEY,JSON.stringify(db));}catch(e){}
+}
+let studentRefreshTimer=null;
+function startStudentRefresh(){
+ if(studentRefreshTimer) clearInterval(studentRefreshTimer);
+ studentRefreshTimer=setInterval(async()=>{
+  if(role!=='student'||!currentStudent)return;
+  try{const old=JSON.stringify(db);await loadRemoteStudent(currentStudent.code);if(JSON.stringify(db)!==old)showPage(activePage);}catch(e){console.warn('همگام‌سازی دانش‌آموز:',e.message);}
+ },15000);
+}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function setError(s){let e=document.getElementById('loginError');e.textContent=s;e.classList.remove('hidden')}
+function switchLogin(which){document.getElementById('studentTab').classList.toggle('active',which==='student');document.getElementById('adminTab').classList.toggle('active',which==='admin');document.getElementById('studentLogin').classList.toggle('hidden',which!=='student');document.getElementById('adminLogin').classList.toggle('hidden',which!=='admin');document.getElementById('loginError').classList.add('hidden')}
+document.getElementById('studentTab').onclick=()=>switchLogin('student');document.getElementById('adminTab').onclick=()=>switchLogin('admin');
+document.getElementById('studentLogin').onsubmit=async e=>{
+ e.preventDefault(); const code=document.getElementById('studentCode').value.trim();
+ try{await loadRemoteStudent(code);role='student';enterApp();startStudentRefresh();}
+ catch(err){setError(err.message||'ورود دانش‌آموز انجام نشد.');}
+};
+document.getElementById('adminLogin').onsubmit=async e=>{
+ e.preventDefault(); const username=document.getElementById('adminUser').value.trim(); const password=document.getElementById('adminPassword').value;
+ if(username!=='admin')return setError('نام کاربری مدیر صحیح نیست.');
+ try{
+  const r=await fetch('/api/admin-login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({password})});
+  const x=await r.json().catch(()=>({})); if(!r.ok)throw new Error(x.error||'ورود مدیر ناموفق بود');
+  localStorage.setItem('pasargad_admin_token',x.token); await loadRemoteForAdmin(x.token); role='admin';enterApp();
+ }catch(err){setError(err.message||'ورود مدیر انجام نشد.');}
+};
+function enterApp(){document.getElementById('loginScreen').classList.add('hidden');document.getElementById('app').classList.remove('hidden');document.getElementById('userLabel').textContent=role==='admin'?'مدیر آموزشگاه':currentStudent.name;buildNav();showPage('dashboard')}
+function logout(){role='';currentStudent=null;if(studentRefreshTimer)clearInterval(studentRefreshTimer);document.getElementById('app').classList.add('hidden');document.getElementById('loginScreen').classList.remove('hidden');document.getElementById('adminLogin').reset();document.getElementById('studentLogin').reset();switchLogin('student')}
+function buildNav(){let items=role==='admin'?[['dashboard','▦','داشبورد'],['students','♙','دانش‌آموزان'],['exams','▤','آزمون‌ها'],['grades','★','نمره‌ها و نتایج'],['assignments','✎','تکالیف'],['announcements','▣','اطلاعیه‌ها']]:[['dashboard','▦','داشبورد'],['mygrades','★','نمره‌ها'],['myassignments','✎','تکالیف'],['myexams','▤','آزمون‌ها'],['announcements','▣','اطلاعیه‌ها']];document.getElementById('nav').innerHTML=items.map(x=>`<button type="button" data-page="${x[0]}"><span class="ico">${x[1]}</span>${x[2]}</button>`).join('')+`<button class="logout" id="logoutBtn"><span class="ico">⇥</span>خروج</button>`;document.querySelectorAll('#nav [data-page]').forEach(b=>b.onclick=()=>showPage(b.dataset.page));document.getElementById('logoutBtn').onclick=logout}
+function pageHead(title,extra=''){return `<div class="page-title"><h2>${title}</h2><div class="actions">${extra}</div></div>`}
+function table(headers,rows){if(!rows.length)return '<div class="empty">هنوز اطلاعاتی ثبت نشده است.</div>';return `<div class="table-wrap"><table><thead><tr>${headers.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`}
+function showPage(p){
+ activePage=p;
+ document.querySelectorAll('#nav [data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===p));
+ const v=document.getElementById('view');
+ const pages={dashboard,students:studentsPage,exams:examsPage,grades:gradesPage,assignments:assignmentsPage,announcements:announcementsPage,mygrades:myGrades,myassignments:myAssignments,myexams:myExams};
+ v.innerHTML=pages[p] ? pages[p]() : '<div class="panel">این بخش پیدا نشد.</div>';
+ wireForms();
+ if(p==='students'){
+   const open=document.getElementById('openStudentForm');
+   const box=document.getElementById('studentFormBox');
+   const cancel=document.getElementById('cancelStudentForm');
+   if(open && box) open.addEventListener('click',()=>{box.classList.remove('hidden');document.querySelector('#addStudent input[name="name"]')?.focus();});
+   if(cancel && box) cancel.addEventListener('click',()=>box.classList.add('hidden'));
+ }
+ const toggles={exams:['openExamForm','examFormBox'],grades:['openGradeForm','gradeFormBox'],assignments:['openAssignmentForm','assignmentFormBox'],announcements:['openAnnouncementForm','announcementFormBox']};
+ if(toggles[p]){
+   const [buttonId,boxId]=toggles[p];
+   const button=document.getElementById(buttonId), box=document.getElementById(boxId);
+   if(button && box) button.addEventListener('click',()=>{box.classList.toggle('hidden');if(!box.classList.contains('hidden')) box.querySelector('input,textarea,select')?.focus();});
+ }
+}
+function dashboard(){
+ if(role==='admin')return `<div class="hero"><div><h2>به پنل مدیریت پاسارگاد خوش آمدید</h2><p>مدیریت دانش‌آموزان، آزمون‌ها، نمره‌ها و تکالیف در یک مکان</p></div><div class="art">🎓</div></div><div class="stats"><div class="stat"><span>دانش‌آموزان ثبت‌شده</span><b>${db.students.length}</b></div><div class="stat"><span>آزمون‌ها</span><b>${db.exams.length}</b></div><div class="stat"><span>نتایج ثبت‌شده</span><b>${db.grades.length}</b></div></div><div class="panel"><h3>شروع سریع</h3><div class="actions"><button class="primary" type="button" onclick="showPage('students')">+ ثبت دانش‌آموز</button><button class="secondary" type="button" onclick="showPage('grades')">ثبت نمره جدید</button><button class="secondary" type="button" onclick="showPage('assignments')">ثبت تکلیف</button></div></div><div class="panel"><h3>آخرین اطلاعیه‌ها</h3>${db.announcements.slice(-4).reverse().map(a=>`<p class="notice">${esc(a.title)} — ${esc(a.body)}</p>`).join('')||'<div class="empty">اطلاعیه‌ای ثبت نشده است.</div>'}</div>`;
+ const s=currentStudent, gs=db.grades.filter(x=>String(x.code)===String(s.code));
+ const avg=gs.length?gs.reduce((a,x)=>a+Number(x.score||0),0)/gs.length:0;
+ const assignments=db.assignments.filter(a=>a.target==='all'||String(a.target)===String(s.code));
+ const status=!gs.length?'هنوز ارزیابی ثبت نشده':avg>=17?'عالی':avg>=14?'خوب':avg>=10?'نیازمند تلاش بیشتر':'نیازمند پیگیری';
+ const pillClass=gs.length&&avg<14?'status-pill status-warn':'status-pill';
+ const subjectsList=['ریاضی','علوم','عربی','زبان انگلیسی','فارسی'];
+ const subjectCards=subjectsList.map(sub=>{const list=gs.filter(g=>g.subject===sub);const a=list.length?list.reduce((n,g)=>n+Number(g.score||0),0)/list.length:null;return `<div class="subject-card"><div class="subject-top"><b>${sub}</b><strong>${a===null?'—':a.toFixed(2)+' از ۲۰'}</strong></div><div class="progress"><i style="width:${a===null?0:Math.max(0,Math.min(100,a*5))}%"></i></div><div class="metric-note">${list.length?list.length+' ارزیابی ثبت‌شده':'هنوز نمره‌ای ثبت نشده'}</div></div>`}).join('');
+ return `<div class="hero"><div><h2>سلام ${esc(s.name)} عزیز! 👋</h2><p>گزارش وضعیت تحصیلی شما در آموزشگاه مجازی علمی برتر پاسارگاد</p><p style="margin-top:8px">پایه ${esc(s.grade||'—')} · کد دانش‌آموزی ${esc(s.code)}</p></div><div class="art">📚</div></div>
+ <div class="stats"><div class="stat"><span>میانگین کل نمرات</span><b>${gs.length?avg.toFixed(2):'—'}</b><div class="metric-note">از ۲۰</div></div><div class="stat"><span>تعداد ارزیابی‌ها</span><b>${gs.length}</b><div class="metric-note">نمرات ثبت‌شده توسط آموزشگاه</div></div><div class="stat"><span>تکالیف قابل مشاهده</span><b>${assignments.length}</b><div class="metric-note">تکالیف شما و تکالیف عمومی</div></div></div>
+ <div class="panel"><div class="page-title"><h2>جمع‌بندی وضعیت تحصیلی</h2><span class="${pillClass}">${status}</span></div>${gs.length?`<p class="notice">میانگین فعلی شما ${avg.toFixed(2)} از ۲۰ است. برای مشاهده جزئیات هر ارزیابی، بخش «نمره‌ها و نتایج» را باز کنید.</p>`:'<div class="academic-empty">هنوز نمره‌ای برای شما ثبت نشده است. پس از ثبت نمرات توسط مدیر، گزارش پیشرفت در این قسمت نمایش داده می‌شود.</div>'}</div>
+ <div class="panel"><h3>عملکرد به تفکیک درس</h3><div class="academic-grid">${subjectCards}</div></div>
+ <div class="panel"><h3>دسترسی سریع</h3><div class="student-shortcuts"><button class="primary" type="button" onclick="showPage('mygrades')">مشاهده کارنامه و نمرات</button><button class="secondary" type="button" onclick="showPage('myassignments')">بررسی تکالیف</button><button class="secondary" type="button" onclick="showPage('myexams')">برنامه آزمون‌ها</button></div></div>
+ <div class="panel"><h3>آخرین نمرات ثبت‌شده</h3>${gs.length?table(['درس','عنوان ارزیابی','نمره'],gs.slice(-5).reverse().map(g=>`<tr><td>${esc(g.subject)}</td><td>${esc(g.title)}</td><td><span class="grade-score">${esc(g.score)} از ۲۰</span></td></tr>`)):'<div class="empty">هنوز نمره‌ای ثبت نشده است.</div>'}</div>
+ <div class="panel"><h3>اطلاعیه‌های آموزشگاه</h3>${db.announcements.filter(a=>role==='admin'||!a.target||a.target==='all'||a.target===currentStudent?.code).slice(-5).reverse().map(a=>`<p class="notice"><b>${esc(a.title)}</b><br>${esc(a.body)}</p>`).join('')||'<div class="empty">اطلاعیه جدیدی وجود ندارد.</div>'}</div>`;
+}
+function studentsPage(){
+ return pageHead('مدیریت دانش‌آموزان','<button class="primary" type="button" id="openStudentForm">+ افزودن دانش‌آموز</button>')+
+ `<div id="studentFormBox" class="panel hidden">
+   <h3>ثبت دانش‌آموز جدید</h3>
+   <form id="addStudent">
+    <div class="form-grid">
+     <div class="field"><label>نام و نام خانوادگی</label><input name="name" required maxlength="100" autocomplete="name"></div>
+     <div class="field"><label>کد دانش‌آموزی (منحصر به فرد)</label><input name="code" required maxlength="40" autocomplete="off"></div>
+     <div class="field"><label>پایه تحصیلی</label><select name="grade"><option>هفتم</option><option>هشتم</option><option>نهم</option><option>دهم</option><option>یازدهم</option><option>دوازدهم</option></select></div>
+     <div class="field"><label>شماره تماس ولی (اختیاری)</label><input name="phone" maxlength="30" inputmode="tel"></div>
+    </div>
+    <div id="studentFormMessage" role="status" aria-live="polite"></div>
+    <div class="actions"><button class="primary" type="button" id="saveStudentBtn" onclick="addStudentNow()">ثبت و افزودن دانش‌آموز</button><button class="secondary" type="button" id="cancelStudentForm">انصراف</button></div>
+   </form>
+  </div>
+  <div class="panel"><h3>اطلاع‌رسانی به دانش‌آموز</h3><form id="studentNoticeForm"><div class="form-grid"><div class="field"><label>گیرنده اطلاعیه</label><select name="target" required><option value="all">همه دانش‌آموزان</option>${db.students.map(st=>`<option value="${esc(st.code)}">${esc(st.name)} — ${esc(st.code)}</option>`).join('')}</select></div><div class="field"><label>عنوان اطلاعیه</label><input name="title" required maxlength="120"></div><div class="field full"><label>متن اطلاعیه</label><textarea name="body" rows="3" required></textarea></div></div><button class="primary" type="submit">ارسال اطلاعیه</button><p class="hint">اطلاعیه پس از ثبت در پنل دانش‌آموز انتخاب‌شده یا همه دانش‌آموزان نمایش داده می‌شود.</p></form></div>
+  <div class="panel"><h3>فهرست دانش‌آموزان (${db.students.length})</h3>${table(['نام','کد دانش‌آموزی','پایه','تماس','عملیات'],db.students.map((st,i)=>`<tr><td>${esc(st.name)}</td><td><b>${esc(st.code)}</b></td><td>${esc(st.grade)}</td><td>${esc(st.phone||'—')}</td><td><button class="danger" type="button" onclick="deleteItem('students',${i})">حذف</button></td></tr>`))}</div>`;
+}
+function examsPage(){return pageHead('مدیریت آزمون‌ها','<button class="primary" type="button" id="openExamForm">+ تعریف آزمون</button>')+`<div id="examFormBox" class="panel hidden"><h3>تعریف آزمون</h3><form id="addExam"><div class="form-grid"><div class="field"><label>عنوان آزمون</label><input name="title" required></div><div class="field"><label>درس</label><select name="subject">${subjects()}</select></div><div class="field"><label>تاریخ برگزاری</label><input name="date" type="date"></div><div class="field"><label>توضیحات</label><input name="desc"></div><div class="field"><label>مخاطب آزمون</label><select name="target"><option value="all">همه دانش‌آموزان</option>${db.students.map(st=>`<option value="${esc(st.code)}">${esc(st.name)} — ${esc(st.code)}</option>`).join('')}</select></div><div class="field full"><label>لینک شرکت در آزمون (اختیاری)</label><input name="url" type="url" inputmode="url" placeholder="https://example.com/exam"><small class="hint">لینک آزمون آنلاین را وارد کنید؛ دانش‌آموزان از پنل خود باز می‌کنند.</small></div></div><button class="primary" type="submit">ثبت آزمون</button></form></div><div class="panel"><h3>آزمون‌های تعریف‌شده</h3>${table(['عنوان','درس','تاریخ','مخاطب','توضیحات','لینک آزمون','عملیات'],db.exams.map((x,i)=>`<tr><td>${esc(x.title)}</td><td>${esc(x.subject)}</td><td>${esc(x.date||'—')}</td><td>${!x.target||x.target==='all'?'همه':esc(db.students.find(st=>st.code===x.target)?.name||x.target)}</td><td>${esc(x.desc||'—')}</td><td>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">باز کردن لینک آزمون</a>`:'—'}</td><td><button class="danger" type="button" onclick="deleteItem('exams',${i})">حذف</button></td></tr>`))}</div>`}
+function subjects(){return ['ریاضی','علوم','عربی','زبان انگلیسی','فارسی'].map(x=>`<option>${x}</option>`).join('')}
+function gradesPage(){return pageHead('ثبت نمره و نتایج','<button class="primary" type="button" id="openGradeForm">+ ثبت نتیجه</button>')+`<div id="gradeFormBox" class="panel hidden"><h3>ثبت نتیجه آزمون / نمره</h3><form id="addGrade"><div class="form-grid"><div class="field"><label>دانش‌آموز</label><select name="code" required ${db.students.length?"":"disabled"}>${db.students.map(s=>`<option value="${esc(s.code)}">${esc(s.name)} — ${esc(s.code)}</option>`).join('')}</select></div><div class="field"><label>درس</label><select name="subject">${subjects()}</select></div><div class="field"><label>عنوان آزمون یا ارزیابی</label><input name="title" required></div><div class="field"><label>نمره از ۲۰</label><input name="score" type="number" min="0" max="20" step=".25" required></div><div class="field full"><label>توضیحات (اختیاری)</label><input name="note"></div></div><button class="primary" ${db.students.length?'':'disabled'}>ذخیره نتیجه</button>${db.students.length?'':'<p class="hint">ابتدا از بخش دانش‌آموزان، دانش‌آموز ثبت کنید.</p>'}</form></div><div class="panel"><h3>نتایج ثبت‌شده</h3>${table(['دانش‌آموز','کد','درس','عنوان','نمره','توضیحات','عملیات'],db.grades.map((g,i)=>{let s=db.students.find(x=>x.code===g.code);return `<tr><td>${esc(s?.name||'حذف‌شده')}</td><td>${esc(g.code)}</td><td>${esc(g.subject)}</td><td>${esc(g.title)}</td><td><b>${esc(g.score)} از ۲۰</b></td><td>${esc(g.note||'—')}</td><td><button class="danger" onclick="deleteItem('grades',${i})">حذف</button></td></tr>`}))}</div>`}
+function assignmentsPage(){return pageHead('مدیریت تکالیف','<button class="primary" type="button" id="openAssignmentForm">+ ثبت تکلیف</button>')+`<div id="assignmentFormBox" class="panel hidden"><h3>ثبت تکلیف جدید</h3><form id="addAssignment"><div class="form-grid"><div class="field"><label>عنوان تکلیف</label><input name="title" required></div><div class="field"><label>درس</label><select name="subject">${subjects()}</select></div><div class="field"><label>مخاطب</label><select name="target"><option value="all">همه دانش‌آموزان</option>${db.students.map(s=>`<option value="${esc(s.code)}">${esc(s.name)} (${esc(s.code)})</option>`).join('')}</select></div><div class="field"><label>مهلت تحویل</label><input name="due" type="date"></div><div class="field full"><label>شرح تکلیف</label><textarea name="body" rows="2"></textarea></div></div><button class="primary">ثبت تکلیف</button></form></div><div class="panel"><h3>تکالیف ثبت‌شده</h3>${table(['عنوان','درس','مخاطب','مهلت','شرح','عملیات'],db.assignments.map((a,i)=>`<tr><td>${esc(a.title)}</td><td>${esc(a.subject)}</td><td>${a.target==='all'?'همه':esc(db.students.find(s=>s.code===a.target)?.name||a.target)}</td><td>${esc(a.due||'—')}</td><td>${esc(a.body||'—')}</td><td><button class="danger" onclick="deleteItem('assignments',${i})">حذف</button></td></tr>`))}</div>`}
+function announcementsPage(){
+ const visible=db.announcements.filter(a=>role==='admin'||!a.target||a.target==='all'||a.target===currentStudent?.code);
+ const composer=role==='admin'?pageHead('اطلاعیه‌ها','<button class="primary" type="button" id="openAnnouncementForm">+ اطلاعیه جدید</button>')+`<div id="announcementFormBox" class="panel hidden"><h3>ارسال اطلاعیه</h3><form id="addAnnouncement"><div class="field"><label>عنوان</label><input name="title" required></div><div class="field"><label>متن اطلاعیه</label><textarea name="body" rows="3" required></textarea></div><div class="field"><label>مخاطب</label><select name="target"><option value="all">همه دانش‌آموزان</option>${db.students.map(st=>`<option value="${esc(st.code)}">${esc(st.name)} — ${esc(st.code)}</option>`).join('')}</select></div><button class="primary" type="submit">انتشار اطلاعیه</button></form></div>`:pageHead('اطلاعیه‌های آموزشگاه');
+ return composer+`<div class="panel"><h3>اطلاعیه‌های منتشرشده</h3>${visible.slice().reverse().map((a)=>`<div class="notice" style="margin-bottom:9px"><b>${esc(a.title)}</b><p>${esc(a.body)}</p>${role==='admin'?`<small>مخاطب: ${a.target&&a.target!=='all'?esc(db.students.find(st=>st.code===a.target)?.name||a.target):'همه دانش‌آموزان'}</small><br><button class="danger" type="button" onclick="deleteItem('announcements',${db.announcements.indexOf(a)})">حذف</button>`:''}</div>`).join('')||'<div class="empty">اطلاعیه‌ای ثبت نشده است.</div>'}</div>`;
+}
+function myGrades(){let arr=db.grades.filter(x=>String(x.code)===String(currentStudent.code));let avg=arr.length?arr.reduce((n,g)=>n+Number(g.score||0),0)/arr.length:null;return pageHead('کارنامه و نمره‌های من')+`<div class="stats"><div class="stat"><span>تعداد نمرات</span><b>${arr.length}</b></div><div class="stat"><span>میانگین کل</span><b>${avg===null?'—':avg.toFixed(2)}</b></div><div class="stat"><span>بالاترین نمره</span><b>${arr.length?Math.max(...arr.map(g=>Number(g.score||0))).toFixed(2):'—'}</b></div></div><div class="panel"><h3>ریز نمرات</h3>${table(['درس','عنوان ارزیابی','نمره','توضیحات'],arr.slice().reverse().map(g=>`<tr><td>${esc(g.subject)}</td><td>${esc(g.title)}</td><td><span class="grade-score">${esc(g.score)} از ۲۰</span></td><td>${esc(g.note||'—')}</td></tr>`))}</div><div class="panel"><h3>میانگین هر درس</h3><div class="academic-grid">${['ریاضی','علوم','عربی','زبان انگلیسی','فارسی'].map(sub=>{let a=arr.filter(g=>g.subject===sub);let m=a.length?a.reduce((n,g)=>n+Number(g.score||0),0)/a.length:null;return `<div class="subject-card"><div class="subject-top"><b>${sub}</b><strong>${m===null?'—':m.toFixed(2)+' / ۲۰'}</strong></div><div class="progress"><i style="width:${m===null?0:Math.max(0,Math.min(100,m*5))}%"></i></div></div>`}).join('')}</div></div>`}
+function myAssignments(){let arr=db.assignments.filter(a=>a.target==='all'||a.target===currentStudent.code);return pageHead('تکالیف من')+`<div class="content-list">${arr.map(a=>`<div class="panel"><h3>${esc(a.title)} <span class="tag">${esc(a.subject)}</span></h3><p class="notice">${esc(a.body||'شرحی ثبت نشده است.')}<br>مهلت تحویل: ${esc(a.due||'مشخص نشده')}</p></div>`).join('')||'<div class="empty">تکلیفی برای شما ثبت نشده است.</div>'}</div>`}
+function myExams(){const list=db.exams.filter(x=>!x.target||x.target==='all'||String(x.target)===String(currentStudent.code));return pageHead('آزمون‌های من')+`<div class="panel">${table(['عنوان آزمون','درس','تاریخ','توضیحات','لینک آزمون'],list.map(x=>`<tr><td>${esc(x.title)}</td><td>${esc(x.subject)}</td><td>${esc(x.date||'—')}</td><td>${esc(x.desc||'—')}</td><td>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">ورود به آزمون</a>`:'لینکی ثبت نشده'}</td></tr>`))}</div>`}
+function addStudentNow(){
+ const form=document.getElementById('addStudent');
+ const msg=document.getElementById('studentFormMessage');
+ const say=(t,ok=false)=>{if(msg){msg.textContent=t;msg.style.color=ok?'#067647':'#b42318';}};
+ if(!form){return;}
+ const name=String(form.elements.namedItem('name')?.value||'').trim();
+ const code=String(form.elements.namedItem('code')?.value||'').trim();
+ const grade=String(form.elements.namedItem('grade')?.value||'هفتم');
+ const phone=String(form.elements.namedItem('phone')?.value||'').trim();
+ if(!name || !code){say('لطفاً نام و کد دانش‌آموزی را وارد کنید.');return;}
+ if(db.students.some(st=>String(st.code).trim().toLowerCase()===code.toLowerCase())){say('این کد دانش‌آموزی قبلاً ثبت شده است.');return;}
+ const student={name,code,grade,phone};
+ db.students.push(student);
+ try {
+   saveDB();
+   // Verify that browser storage accepted the new record when available.
+   const stored=JSON.parse(window.localStorage.getItem(KEY)||'null');
+   if(stored && Array.isArray(stored.students) && !stored.students.some(x=>String(x.code)===code)) throw new Error('verify failed');
+ } catch(err) {
+   // Keep the record in the current session if storage is blocked (e.g. some file:// browsers).
+   memoryStore=JSON.parse(JSON.stringify(db));
+ }
+ form.reset();
+ showPage('students');
+ const notice=document.createElement('div');
+ notice.className='panel'; notice.setAttribute('role','status');
+ notice.textContent='دانش‌آموز «'+name+'» با کد «'+code+'» با موفقیت به فهرست اضافه شد.';
+ document.getElementById('view').prepend(notice);
+}
+window.addStudentNow=addStudentNow;
+function wireForms(){
+  // Each form gets its own captured reference. Reusing one mutable `f`
+  // variable here caused every submit handler to read the last form instead.
+  const bind=(id,handler)=>{
+    const form=document.getElementById(id);
+    if(!form || form.dataset.submitBound==='1') return;
+    form.dataset.submitBound='1';
+    form.addEventListener('submit',event=>{
+      event.preventDefault();
+      try { handler(form); }
+      catch(error){
+        console.error('Pasargad form error:',id,error);
+        const msg=form.querySelector('[data-form-message]') || document.createElement('p');
+        msg.className='hint';
+        msg.textContent='ثبت اطلاعات انجام نشد. لطفاً فیلدها را بررسی و دوباره تلاش کنید.';
+        if(!msg.parentNode) form.appendChild(msg);
+      }
+    });
+  };
+  bind('addStudent',()=>addStudentNow());
+  bind('addExam',form=>{
+    const data=Object.fromEntries(new FormData(form));
+    if(!String(data.title||'').trim()) return;
+    db.exams.push({...data,createdAt:new Date().toISOString()});
+    saveDB();
+    showPage('exams');
+    showSavedMessage('آزمون با موفقیت ثبت شد.');
+  });
+  bind('addGrade',form=>{
+    const data=Object.fromEntries(new FormData(form));
+    if(!data.code || !String(data.title||'').trim() || data.score==='') return;
+    db.grades.push({...data,createdAt:new Date().toISOString()});
+    saveDB();
+    showPage('grades');
+    showSavedMessage('نمره با موفقیت ثبت شد.');
+  });
+  bind('addAssignment',form=>{
+    const data=Object.fromEntries(new FormData(form));
+    if(!String(data.title||'').trim()) return;
+    db.assignments.push({...data,createdAt:new Date().toISOString()});
+    saveDB();
+    showPage('assignments');
+    showSavedMessage('تکلیف با موفقیت ثبت شد.');
+  });
+  bind('addAnnouncement',form=>{
+    const data=Object.fromEntries(new FormData(form));
+    if(!String(data.title||'').trim() || !String(data.body||'').trim()) return;
+    db.announcements.push({...data,target:data.target||'all',createdAt:new Date().toISOString()});
+    saveDB();
+    showPage('announcements');
+    showSavedMessage('اطلاعیه با موفقیت منتشر شد.');
+  });
+  bind('studentNoticeForm',form=>{
+    const data=Object.fromEntries(new FormData(form));
+    if(!String(data.title||'').trim() || !String(data.body||'').trim()) return;
+    db.announcements.push({...data,target:data.target||'all',createdAt:new Date().toISOString()});
+    saveDB();
+    showPage('students');
+    showSavedMessage('اطلاعیه برای مخاطب انتخاب‌شده ثبت شد.');
+  });
+}
+function showSavedMessage(message){
+  const view=document.getElementById('view');
+  if(!view) return;
+  const note=document.createElement('div');
+  note.className='panel';
+  note.setAttribute('role','status');
+  note.style.borderColor='#9bd9bd';
+  note.textContent=message;
+  view.prepend(note);
+}
+
+function deleteItem(type,i){if(confirm('از حذف این مورد مطمئن هستید؟')){db[type].splice(i,1);saveDB();showPage(activePage)}}
+document.getElementById('globalSearch').addEventListener('input',e=>{
+  const q=e.target.value.trim();
+  const view=document.getElementById('view');
+  if(!q){ view.querySelectorAll('.search-muted').forEach(x=>x.classList.remove('search-muted')); return; }
+  view.querySelectorAll('tr, .notice, .panel').forEach(el=>{
+    el.classList.toggle('search-muted', !el.innerText.toLowerCase().includes(q.toLowerCase()));
+  });
+});
+/* Expose handlers for buttons rendered dynamically inside the dashboard. */
+window.showPage = showPage;
+window.deleteItem = deleteItem;
+window.logout = logout;
+window.addEventListener('error', ev => {
+  console.error('Pasargad UI error:', ev.message);
+});
+</script></body></html>
